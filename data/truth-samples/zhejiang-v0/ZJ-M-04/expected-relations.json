@@ -1,0 +1,41 @@
+{
+  "sample_id": "ZJ-M-04",
+  "as_of_date": "2026-03-20",
+  "person_person_relations": [
+    {
+      "subject": "施清宏",
+      "object": "刘捷",
+      "relation_type": "working_proximity",
+      "expected_level": "candidate",
+      "source_refs": [],
+      "notes": "v0 作为办公线工作接近候选样本保留，后续需更直接来源或人工确认。"
+    }
+  ],
+  "person_org_relations": [
+    {
+      "subject": "施清宏",
+      "object": "浙江省人民政府办公厅",
+      "relation_type": "tenure_in",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "org_org_relations": [
+    {
+      "subject": "浙江省人民政府办公厅",
+      "object": "浙江省人民政府",
+      "relation_type": "org_hierarchy",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "notes": [
+    "ZJ-M-04 用于测试办公线标准化、机构上下级关系和工作接近候选边界。"
+  ]
+}

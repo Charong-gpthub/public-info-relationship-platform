@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-03",
+  "expected_relations": [
+    {
+      "subject": "刘捷",
+      "object": "徐文光",
+      "relation_type": "formal_hierarchy",
+      "result_level": "confirmed",
+      "rule_code": "RL-PP-HIER-01"
+    },
+    {
+      "subject": "刘捷",
+      "object": "徐文光",
+      "relation_type": "same_organization",
+      "result_level": "confirmed",
+      "rule_code": "RL-PP-ORG-01"
+    }
+  ]
+}

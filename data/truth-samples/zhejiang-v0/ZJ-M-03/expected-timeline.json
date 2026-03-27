@@ -1,0 +1,24 @@
+{
+  "sample_id": "ZJ-M-03",
+  "as_of_date": "2026-03-20",
+  "timeline_events": [],
+  "timeline_snapshots": [
+    {
+      "as_of_date": "2026-03-20",
+      "active_roles": [
+        {
+          "organization": "中共浙江省委",
+          "position": "省委常委"
+        },
+        {
+          "organization": "浙江省人民政府",
+          "position": "常务副省长"
+        }
+      ],
+      "notes": "用于验证双线角色和时间切片展示。"
+    }
+  ],
+  "notes": [
+    "v0 不包含升迁或调任派生事件，后续需补正式任命或履历来源。"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": "ZJ-B-01",
+  "as_of_date": "2026-03-20",
+  "observations": [
+    {
+      "observation_id": "OBS-B01-01",
+      "source_ref": "S1",
+      "published_at": "2025-02-25",
+      "summary": "公开来源显示王成担任省委副书记、组织部部长。"
+    }
+  ],
+  "tenure_facts": [
+    {
+      "fact_id": "TEN-B01-01",
+      "person_name": "王成",
+      "organization": "中共浙江省委",
+      "position": "省委副书记",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1"
+      ]
+    },
+    {
+      "fact_id": "TEN-B01-02",
+      "person_name": "王成",
+      "organization": "中共浙江省委组织部",
+      "position": "组织部部长",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "high",
+      "source_refs": [
+        "S1"
+      ]
+    }
+  ],
+  "education_facts": [],
+  "event_facts": [],
+  "affiliation_facts": []
+}

@@ -1,0 +1,74 @@
+{
+  "sample_id": "ZJ-M-04",
+  "as_of_date": "2026-03-20",
+  "observations": [
+    {
+      "observation_id": "OBS-04-01",
+      "source_ref": "S1",
+      "published_at": "2025-03-10",
+      "summary": "公开来源显示施清宏担任省政府副秘书长。"
+    },
+    {
+      "observation_id": "OBS-04-02",
+      "source_ref": "S2",
+      "published_at": "2025-04-14",
+      "summary": "公开来源显示施清宏以省政府副秘书长身份主持有关会议。"
+    }
+  ],
+  "tenure_facts": [
+    {
+      "fact_id": "TEN-04-01",
+      "person_name": "施清宏",
+      "organization": "浙江省人民政府办公厅",
+      "position": "省政府副秘书长",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "notes": "v0 采用办公厅口径标准化，后续可结合更直接领导页继续校正。"
+    }
+  ],
+  "education_facts": [],
+  "event_facts": [],
+  "affiliation_facts": [
+    {
+      "fact_id": "AFF-04-01",
+      "subject_type": "person",
+      "subject_name": "施清宏",
+      "target_type": "system",
+      "target": "general_office_line",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "fact_id": "AFF-04-02",
+      "subject_type": "organization",
+      "subject_name": "浙江省人民政府办公厅",
+      "target_type": "organization",
+      "target": "浙江省人民政府",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "notes": "用于支撑办公厅与省政府之间的组织层级样本。"
+    }
+  ]
+}

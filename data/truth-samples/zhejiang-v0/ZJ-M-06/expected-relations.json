@@ -1,0 +1,42 @@
+{
+  "sample_id": "ZJ-M-06",
+  "as_of_date": "2026-03-20",
+  "person_person_relations": [
+    {
+      "subject": "姚高员",
+      "object": "刘非",
+      "relation_type": "same_leadership_team",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S3"
+      ],
+      "notes": "用于验证杭州市党政同班子关系。"
+    }
+  ],
+  "person_org_relations": [
+    {
+      "subject": "姚高员",
+      "object": "中共杭州市委",
+      "relation_type": "tenure_in",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S3"
+      ]
+    },
+    {
+      "subject": "姚高员",
+      "object": "杭州市人民政府",
+      "relation_type": "tenure_in",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "org_org_relations": [],
+  "notes": [
+    "ZJ-M-06 是地市政府主轴样本，同时验证多角色时间切片。"
+  ]
+}

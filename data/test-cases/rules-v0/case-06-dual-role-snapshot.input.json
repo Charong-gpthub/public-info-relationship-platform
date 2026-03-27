@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-06",
+  "description": "双角色时间切片",
+  "as_of_date": "2026-03-20",
+  "facts": [
+    {
+      "person_name": "刘捷",
+      "organization": "中共浙江省委",
+      "position": "省委副书记",
+      "status": "normalized"
+    },
+    {
+      "person_name": "刘捷",
+      "organization": "浙江省人民政府",
+      "position": "省长",
+      "status": "normalized"
+    }
+  ]
+}

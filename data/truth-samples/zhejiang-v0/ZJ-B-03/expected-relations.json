@@ -1,0 +1,29 @@
+{
+  "sample_id": "ZJ-B-03",
+  "as_of_date": "2026-03-20",
+  "person_person_relations": [
+    {
+      "subject": "陈瑾",
+      "object": "姚高员",
+      "relation_type": "formal_hierarchy",
+      "expected_level": "candidate",
+      "source_refs": [
+        "S1"
+      ],
+      "notes": "可作为政府副职样本，后续补更直接工作分工来源后再升级。"
+    }
+  ],
+  "person_org_relations": [
+    {
+      "subject": "陈瑾",
+      "object": "杭州市人民政府",
+      "relation_type": "tenure_in",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S1"
+      ]
+    }
+  ],
+  "org_org_relations": [],
+  "notes": []
+}

@@ -1,0 +1,21 @@
+{
+  "sample_id": "ZJ-B-04",
+  "as_of_date": "2026-03-20",
+  "timeline_events": [],
+  "timeline_snapshots": [
+    {
+      "as_of_date": "2026-03-20",
+      "active_roles": [
+        {
+          "organization": "中共宁波市委",
+          "position": "市委常委"
+        },
+        {
+          "organization": "宁波市人民政府",
+          "position": "副市长"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

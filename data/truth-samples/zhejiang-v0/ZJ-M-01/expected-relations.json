@@ -1,0 +1,32 @@
+{
+  "sample_id": "ZJ-M-01",
+  "as_of_date": "2026-03-20",
+  "person_person_relations": [
+    {
+      "subject": "王浩",
+      "object": "刘捷",
+      "relation_type": "same_leadership_team",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S2"
+      ],
+      "notes": "用于验证省级核心党政主轴的同班子关系。"
+    }
+  ],
+  "person_org_relations": [
+    {
+      "subject": "王浩",
+      "object": "中共浙江省委",
+      "relation_type": "tenure_in",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "org_org_relations": [],
+  "notes": [
+    "ZJ-M-01 以党委主轴样本为主，不在 v0 中扩展更多人际关系。"
+  ]
+}

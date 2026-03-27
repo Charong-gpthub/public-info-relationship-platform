@@ -1,0 +1,18 @@
+{
+  "log_id": "CAP-20260320-0001",
+  "log_type": "capture",
+  "object_type": "source_snapshot",
+  "object_id": "ZJ-M-01-S1",
+  "status": "success",
+  "started_at": "2026-03-20T22:57:32+08:00",
+  "ended_at": "2026-03-20T22:57:40+08:00",
+  "message": "Official webpage captured successfully.",
+  "error_message": null,
+  "trigger_source": "manual_capture",
+  "url": "https://ct.zj.gov.cn/art/2025/7/28/art_1688014_59027323.html",
+  "http_status": 200,
+  "capture_status": "success",
+  "retry_count": 0,
+  "snapshot_path": "data/snapshots/zhejiang/web/20260320_web_ZJ-M-01_s1.html",
+  "content_hash": "examplehash001"
+}

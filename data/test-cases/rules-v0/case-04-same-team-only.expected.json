@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-04",
+  "expected_relations": [
+    {
+      "subject": "刘非",
+      "object": "姚高员",
+      "relation_type": "same_leadership_team",
+      "result_level": "confirmed",
+      "rule_code": "RL-PP-TEAM-01"
+    }
+  ],
+  "forbidden_relations": [
+    {
+      "subject": "刘非",
+      "object": "姚高员",
+      "relation_type": "formal_hierarchy"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sample_id": "ZJ-M-05",
+  "as_of_date": "2026-03-20",
+  "timeline_events": [],
+  "timeline_snapshots": [
+    {
+      "as_of_date": "2026-03-20",
+      "active_roles": [
+        {
+          "organization": "中共浙江省委",
+          "position": "省委常委"
+        },
+        {
+          "organization": "中共杭州市委",
+          "position": "市委书记"
+        }
+      ],
+      "notes": "用于验证地市党委主轴双角色展示。"
+    }
+  ],
+  "notes": [
+    "v0 只验证当前角色切片，不断言任命事件。"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "sample_id": "ZJ-M-04",
+  "terms": {
+    "organizations": [
+      {
+        "term_id": "org_zj_government",
+        "raw_value": "浙江省政府",
+        "normalized_value": "浙江省人民政府",
+        "term_type": "organization",
+        "status": "normalized"
+      },
+      {
+        "term_id": "org_zj_government_office",
+        "raw_value": "省政府办公厅",
+        "normalized_value": "浙江省人民政府办公厅",
+        "term_type": "organization",
+        "status": "normalized"
+      }
+    ],
+    "positions": [
+      {
+        "term_id": "pos_government_vice_secretary_general",
+        "raw_value": "省政府副秘书长",
+        "normalized_value": "省政府副秘书长",
+        "term_type": "position",
+        "status": "normalized"
+      }
+    ],
+    "systems": [
+      {
+        "term_id": "sys_government",
+        "raw_value": "政府系统",
+        "normalized_value": "government_system",
+        "term_type": "system",
+        "status": "normalized"
+      },
+      {
+        "term_id": "sys_general_office_line",
+        "raw_value": "办公线",
+        "normalized_value": "general_office_line",
+        "term_type": "system",
+        "status": "normalized"
+      }
+    ]
+  }
+}

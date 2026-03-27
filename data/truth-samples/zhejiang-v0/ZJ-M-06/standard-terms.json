@@ -1,0 +1,53 @@
+{
+  "sample_id": "ZJ-M-06",
+  "terms": {
+    "organizations": [
+      {
+        "term_id": "org_hz_party_committee",
+        "raw_value": "杭州市委",
+        "normalized_value": "中共杭州市委",
+        "term_type": "organization",
+        "status": "normalized"
+      },
+      {
+        "term_id": "org_hz_government",
+        "raw_value": "杭州市政府",
+        "normalized_value": "杭州市人民政府",
+        "term_type": "organization",
+        "status": "normalized"
+      }
+    ],
+    "positions": [
+      {
+        "term_id": "pos_municipal_party_deputy_secretary",
+        "raw_value": "市委副书记",
+        "normalized_value": "市委副书记",
+        "term_type": "position",
+        "status": "normalized"
+      },
+      {
+        "term_id": "pos_mayor",
+        "raw_value": "市长",
+        "normalized_value": "市长",
+        "term_type": "position",
+        "status": "normalized"
+      }
+    ],
+    "systems": [
+      {
+        "term_id": "sys_party_committee",
+        "raw_value": "党委系统",
+        "normalized_value": "party_committee_system",
+        "term_type": "system",
+        "status": "normalized"
+      },
+      {
+        "term_id": "sys_government",
+        "raw_value": "政府系统",
+        "normalized_value": "government_system",
+        "term_type": "system",
+        "status": "normalized"
+      }
+    ]
+  }
+}

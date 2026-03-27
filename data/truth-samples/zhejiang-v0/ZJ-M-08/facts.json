@@ -1,0 +1,96 @@
+{
+  "sample_id": "ZJ-M-08",
+  "as_of_date": "2026-03-20",
+  "observations": [
+    {
+      "observation_id": "OBS-08-01",
+      "source_ref": "S1",
+      "published_at": "2025-05-26",
+      "summary": "公开来源显示汤飞帆担任市委副书记、市长。"
+    },
+    {
+      "observation_id": "OBS-08-02",
+      "source_ref": "S2",
+      "published_at": "2025-08-19",
+      "summary": "公开来源显示汤飞帆以市长身份主持市政府常务会议。"
+    },
+    {
+      "observation_id": "OBS-08-03",
+      "source_ref": "S3",
+      "published_at": "2025-06-13",
+      "summary": "公开来源显示汤飞帆与彭佳学共同出席宁波大会。"
+    }
+  ],
+  "tenure_facts": [
+    {
+      "fact_id": "TEN-08-01",
+      "person_name": "汤飞帆",
+      "organization": "中共宁波市委",
+      "position": "市委副书记",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "fact_id": "TEN-08-02",
+      "person_name": "汤飞帆",
+      "organization": "宁波市人民政府",
+      "position": "市长",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "high",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ],
+  "education_facts": [],
+  "event_facts": [],
+  "affiliation_facts": [
+    {
+      "fact_id": "AFF-08-01",
+      "subject_type": "person",
+      "subject_name": "汤飞帆",
+      "target_type": "system",
+      "target": "party_committee_system",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "fact_id": "AFF-08-02",
+      "subject_type": "person",
+      "subject_name": "汤飞帆",
+      "target_type": "system",
+      "target": "government_system",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    }
+  ]
+}

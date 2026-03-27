@@ -1,0 +1,17 @@
+{
+  "sample_id": "ZJ-B-03",
+  "as_of_date": "2026-03-20",
+  "timeline_events": [],
+  "timeline_snapshots": [
+    {
+      "as_of_date": "2026-03-20",
+      "active_roles": [
+        {
+          "organization": "杭州市人民政府",
+          "position": "常务副市长"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

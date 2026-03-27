@@ -1,0 +1,24 @@
+{
+  "sample_id": "ZJ-M-02",
+  "as_of_date": "2026-03-20",
+  "timeline_events": [],
+  "timeline_snapshots": [
+    {
+      "as_of_date": "2026-03-20",
+      "active_roles": [
+        {
+          "organization": "中共浙江省委",
+          "position": "省委副书记"
+        },
+        {
+          "organization": "浙江省人民政府",
+          "position": "省长"
+        }
+      ],
+      "notes": "用于验证同一人物在同一时间切片下存在多项活跃角色。"
+    }
+  ],
+  "notes": [
+    "v0 重点验证时间切片和多角色展示，不断言 appointment/removal 事件。"
+  ]
+}

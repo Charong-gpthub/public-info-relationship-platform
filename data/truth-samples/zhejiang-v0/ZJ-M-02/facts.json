@@ -1,0 +1,88 @@
+{
+  "sample_id": "ZJ-M-02",
+  "as_of_date": "2026-03-20",
+  "observations": [
+    {
+      "observation_id": "OBS-02-01",
+      "source_ref": "S1",
+      "published_at": "2025-04-25",
+      "summary": "公开来源显示刘捷担任省委副书记、省长。"
+    },
+    {
+      "observation_id": "OBS-02-02",
+      "source_ref": "S2",
+      "published_at": "2026-03-06",
+      "summary": "公开来源显示刘捷以省委副书记、省长身份参加浙江代表团审议。"
+    }
+  ],
+  "tenure_facts": [
+    {
+      "fact_id": "TEN-02-01",
+      "person_name": "刘捷",
+      "organization": "中共浙江省委",
+      "position": "省委副书记",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "high",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "fact_id": "TEN-02-02",
+      "person_name": "刘捷",
+      "organization": "浙江省人民政府",
+      "position": "省长",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "high",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "education_facts": [],
+  "event_facts": [],
+  "affiliation_facts": [
+    {
+      "fact_id": "AFF-02-01",
+      "subject_type": "person",
+      "subject_name": "刘捷",
+      "target_type": "system",
+      "target": "party_committee_system",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "fact_id": "AFF-02-02",
+      "subject_type": "person",
+      "subject_name": "刘捷",
+      "target_type": "system",
+      "target": "government_system",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    }
+  ]
+}

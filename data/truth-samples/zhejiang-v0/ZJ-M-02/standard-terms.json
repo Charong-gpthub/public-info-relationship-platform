@@ -1,0 +1,53 @@
+{
+  "sample_id": "ZJ-M-02",
+  "terms": {
+    "organizations": [
+      {
+        "term_id": "org_zj_party_committee",
+        "raw_value": "浙江省委",
+        "normalized_value": "中共浙江省委",
+        "term_type": "organization",
+        "status": "normalized"
+      },
+      {
+        "term_id": "org_zj_government",
+        "raw_value": "浙江省政府",
+        "normalized_value": "浙江省人民政府",
+        "term_type": "organization",
+        "status": "normalized"
+      }
+    ],
+    "positions": [
+      {
+        "term_id": "pos_party_deputy_secretary",
+        "raw_value": "省委副书记",
+        "normalized_value": "省委副书记",
+        "term_type": "position",
+        "status": "normalized"
+      },
+      {
+        "term_id": "pos_governor",
+        "raw_value": "省长",
+        "normalized_value": "省长",
+        "term_type": "position",
+        "status": "normalized"
+      }
+    ],
+    "systems": [
+      {
+        "term_id": "sys_party_committee",
+        "raw_value": "党委系统",
+        "normalized_value": "party_committee_system",
+        "term_type": "system",
+        "status": "normalized"
+      },
+      {
+        "term_id": "sys_government",
+        "raw_value": "政府系统",
+        "normalized_value": "government_system",
+        "term_type": "system",
+        "status": "normalized"
+      }
+    ]
+  }
+}

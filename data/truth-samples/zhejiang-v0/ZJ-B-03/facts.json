@@ -1,0 +1,32 @@
+{
+  "sample_id": "ZJ-B-03",
+  "as_of_date": "2026-03-20",
+  "observations": [
+    {
+      "observation_id": "OBS-B03-01",
+      "source_ref": "S1",
+      "published_at": "2025-04-28",
+      "summary": "公开来源显示陈瑾担任常务副市长。"
+    }
+  ],
+  "tenure_facts": [
+    {
+      "fact_id": "TEN-B03-01",
+      "person_name": "陈瑾",
+      "organization": "杭州市人民政府",
+      "position": "常务副市长",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "high",
+      "source_refs": [
+        "S1"
+      ]
+    }
+  ],
+  "education_facts": [],
+  "event_facts": [],
+  "affiliation_facts": []
+}

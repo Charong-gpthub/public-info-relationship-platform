@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "public-info-relationship-platform-backend"
+version = "0.1.0"
+description = "Backend skeleton for the Public Information Relationship Research Platform"
+requires-python = ">=3.13"
+dependencies = [
+  "alembic>=1.14,<2.0",
+  "fastapi>=0.118,<1.0",
+  "pydantic-settings>=2.10,<3.0",
+  "sqlalchemy>=2.0,<3.0",
+  "uvicorn[standard]>=0.34,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "httpx>=0.28,<1.0",
+  "pytest>=8.4,<9.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

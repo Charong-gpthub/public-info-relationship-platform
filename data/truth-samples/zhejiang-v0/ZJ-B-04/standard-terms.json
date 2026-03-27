@@ -1,0 +1,53 @@
+{
+  "sample_id": "ZJ-B-04",
+  "terms": {
+    "organizations": [
+      {
+        "term_id": "org_nb_party_committee",
+        "raw_value": "宁波市委",
+        "normalized_value": "中共宁波市委",
+        "term_type": "organization",
+        "status": "normalized"
+      },
+      {
+        "term_id": "org_nb_government",
+        "raw_value": "宁波市政府",
+        "normalized_value": "宁波市人民政府",
+        "term_type": "organization",
+        "status": "normalized"
+      }
+    ],
+    "positions": [
+      {
+        "term_id": "pos_municipal_party_standing_committee",
+        "raw_value": "市委常委",
+        "normalized_value": "市委常委",
+        "term_type": "position",
+        "status": "normalized"
+      },
+      {
+        "term_id": "pos_vice_mayor",
+        "raw_value": "副市长",
+        "normalized_value": "副市长",
+        "term_type": "position",
+        "status": "normalized"
+      }
+    ],
+    "systems": [
+      {
+        "term_id": "sys_party_committee",
+        "raw_value": "党委系统",
+        "normalized_value": "party_committee_system",
+        "term_type": "system",
+        "status": "normalized"
+      },
+      {
+        "term_id": "sys_government",
+        "raw_value": "政府系统",
+        "normalized_value": "government_system",
+        "term_type": "system",
+        "status": "normalized"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "case_id": "CASE-07",
+  "description": "未知起任时间不生成任命事件",
+  "as_of_date": "2026-03-20",
+  "facts": [
+    {
+      "person_name": "王浩",
+      "organization": "中共浙江省委",
+      "position": "省委书记",
+      "start_date": null,
+      "status": "normalized",
+      "evidence_type": "current_role_observation"
+    }
+  ]
+}

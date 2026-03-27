@@ -1,0 +1,21 @@
+{
+  "sample_id": "ZJ-B-01",
+  "as_of_date": "2026-03-20",
+  "timeline_events": [],
+  "timeline_snapshots": [
+    {
+      "as_of_date": "2026-03-20",
+      "active_roles": [
+        {
+          "organization": "中共浙江省委",
+          "position": "省委副书记"
+        },
+        {
+          "organization": "中共浙江省委组织部",
+          "position": "组织部部长"
+        }
+      ]
+    }
+  ],
+  "notes": []
+}

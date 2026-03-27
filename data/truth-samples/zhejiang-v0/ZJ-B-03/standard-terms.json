@@ -1,0 +1,32 @@
+{
+  "sample_id": "ZJ-B-03",
+  "terms": {
+    "organizations": [
+      {
+        "term_id": "org_hz_government",
+        "raw_value": "杭州市政府",
+        "normalized_value": "杭州市人民政府",
+        "term_type": "organization",
+        "status": "normalized"
+      }
+    ],
+    "positions": [
+      {
+        "term_id": "pos_exec_vice_mayor",
+        "raw_value": "常务副市长",
+        "normalized_value": "常务副市长",
+        "term_type": "position",
+        "status": "normalized"
+      }
+    ],
+    "systems": [
+      {
+        "term_id": "sys_government",
+        "raw_value": "政府系统",
+        "normalized_value": "government_system",
+        "term_type": "system",
+        "status": "normalized"
+      }
+    ]
+  }
+}

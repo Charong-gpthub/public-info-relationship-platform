@@ -1,0 +1,41 @@
+{
+  "sample_id": "ZJ-M-01",
+  "terms": {
+    "organizations": [
+      {
+        "term_id": "org_zj_party_committee",
+        "raw_value": "浙江省委",
+        "normalized_value": "中共浙江省委",
+        "term_type": "organization",
+        "status": "normalized"
+      }
+    ],
+    "positions": [
+      {
+        "term_id": "pos_party_secretary",
+        "raw_value": "省委书记",
+        "normalized_value": "省委书记",
+        "term_type": "position",
+        "status": "normalized"
+      }
+    ],
+    "places": [
+      {
+        "term_id": "place_zhejiang",
+        "raw_value": "浙江",
+        "normalized_value": "浙江省",
+        "term_type": "place",
+        "status": "normalized"
+      }
+    ],
+    "systems": [
+      {
+        "term_id": "sys_party_committee",
+        "raw_value": "党委系统",
+        "normalized_value": "party_committee_system",
+        "term_type": "system",
+        "status": "normalized"
+      }
+    ]
+  }
+}

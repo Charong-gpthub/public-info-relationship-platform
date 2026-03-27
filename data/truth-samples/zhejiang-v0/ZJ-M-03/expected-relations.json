@@ -1,0 +1,51 @@
+{
+  "sample_id": "ZJ-M-03",
+  "as_of_date": "2026-03-20",
+  "person_person_relations": [
+    {
+      "subject": "徐文光",
+      "object": "刘捷",
+      "relation_type": "formal_hierarchy",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S1"
+      ],
+      "notes": "用于验证省政府内部正式层级关系。"
+    },
+    {
+      "subject": "徐文光",
+      "object": "刘捷",
+      "relation_type": "same_organization",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S1"
+      ],
+      "notes": "两者同属浙江省人民政府公开班子。"
+    }
+  ],
+  "person_org_relations": [
+    {
+      "subject": "徐文光",
+      "object": "中共浙江省委",
+      "relation_type": "tenure_in",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S2"
+      ]
+    },
+    {
+      "subject": "徐文光",
+      "object": "浙江省人民政府",
+      "relation_type": "tenure_in",
+      "expected_level": "confirmed",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "org_org_relations": [],
+  "notes": [
+    "ZJ-M-03 用于测试同一人物的党委与政府双线角色，以及与省长的正式层级关系。"
+  ]
+}

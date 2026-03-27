@@ -1,0 +1,72 @@
+{
+  "sample_id": "ZJ-M-07",
+  "as_of_date": "2026-03-20",
+  "observations": [
+    {
+      "observation_id": "OBS-07-01",
+      "source_ref": "S1",
+      "published_at": "2025-03-11",
+      "summary": "公开来源显示彭佳学担任省委常委、宁波市委书记。"
+    },
+    {
+      "observation_id": "OBS-07-02",
+      "source_ref": "S2",
+      "published_at": "2025-06-13",
+      "summary": "公开来源显示彭佳学以省委常委、宁波市委书记身份主持会议。"
+    }
+  ],
+  "tenure_facts": [
+    {
+      "fact_id": "TEN-07-01",
+      "person_name": "彭佳学",
+      "organization": "中共浙江省委",
+      "position": "省委常委",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "fact_id": "TEN-07-02",
+      "person_name": "彭佳学",
+      "organization": "中共宁波市委",
+      "position": "市委书记",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "high",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    }
+  ],
+  "education_facts": [],
+  "event_facts": [],
+  "affiliation_facts": [
+    {
+      "fact_id": "AFF-07-01",
+      "subject_type": "person",
+      "subject_name": "彭佳学",
+      "target_type": "system",
+      "target": "party_committee_system",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "CASE-07",
+  "expected_timeline": {
+    "active_roles": [
+      {
+        "organization": "中共浙江省委",
+        "position": "省委书记"
+      }
+    ],
+    "forbidden_events": [
+      {
+        "event_type": "appointment"
+      }
+    ]
+  }
+}

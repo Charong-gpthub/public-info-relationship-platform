@@ -1,0 +1,19 @@
+{
+  "case_id": "CASE-03",
+  "description": "政府内部正式层级关系",
+  "as_of_date": "2026-03-20",
+  "facts": [
+    {
+      "person_name": "刘捷",
+      "organization": "浙江省人民政府",
+      "position": "省长",
+      "status": "normalized"
+    },
+    {
+      "person_name": "徐文光",
+      "organization": "浙江省人民政府",
+      "position": "常务副省长",
+      "status": "normalized"
+    }
+  ]
+}

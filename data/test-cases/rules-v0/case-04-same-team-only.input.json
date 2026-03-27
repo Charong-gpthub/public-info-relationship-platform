@@ -1,0 +1,25 @@
+{
+  "case_id": "CASE-04",
+  "description": "跨党政主轴只保留同班子",
+  "as_of_date": "2026-03-20",
+  "facts": [
+    {
+      "person_name": "刘非",
+      "organization": "中共杭州市委",
+      "position": "市委书记",
+      "status": "normalized"
+    },
+    {
+      "person_name": "姚高员",
+      "organization": "中共杭州市委",
+      "position": "市委副书记",
+      "status": "normalized"
+    },
+    {
+      "person_name": "姚高员",
+      "organization": "杭州市人民政府",
+      "position": "市长",
+      "status": "normalized"
+    }
+  ]
+}

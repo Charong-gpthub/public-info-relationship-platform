@@ -1,0 +1,58 @@
+{
+  "sample_id": "ZJ-M-01",
+  "as_of_date": "2026-03-20",
+  "observations": [
+    {
+      "observation_id": "OBS-01-01",
+      "source_ref": "S1",
+      "published_at": "2025-07-28",
+      "summary": "公开来源显示王浩担任省委书记。"
+    },
+    {
+      "observation_id": "OBS-01-02",
+      "source_ref": "S2",
+      "published_at": "2026-03-06",
+      "summary": "公开来源显示王浩以省委书记身份主持浙江代表团审议。"
+    }
+  ],
+  "tenure_facts": [
+    {
+      "fact_id": "TEN-01-01",
+      "person_name": "王浩",
+      "organization": "中共浙江省委",
+      "position": "省委书记",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "time_text_raw": "未直接披露起任时间",
+      "status": "normalized",
+      "confidence": "high",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "notes": "v0 以当前公开角色观测入库，不在本样本中声明具体起任日期。"
+    }
+  ],
+  "education_facts": [],
+  "event_facts": [],
+  "affiliation_facts": [
+    {
+      "fact_id": "AFF-01-01",
+      "subject_type": "person",
+      "subject_name": "王浩",
+      "target_type": "system",
+      "target": "party_committee_system",
+      "start_date": null,
+      "end_date": null,
+      "date_granularity": "unknown",
+      "status": "normalized",
+      "confidence": "medium",
+      "source_refs": [
+        "S1",
+        "S2"
+      ],
+      "notes": "根据当前公开角色映射到党委系统。"
+    }
+  ]
+}

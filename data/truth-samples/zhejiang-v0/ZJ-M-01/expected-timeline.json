@@ -1,0 +1,20 @@
+{
+  "sample_id": "ZJ-M-01",
+  "as_of_date": "2026-03-20",
+  "timeline_events": [],
+  "timeline_snapshots": [
+    {
+      "as_of_date": "2026-03-20",
+      "active_roles": [
+        {
+          "organization": "中共浙江省委",
+          "position": "省委书记"
+        }
+      ],
+      "notes": "v0 仅验证时间切片下的当前角色。"
+    }
+  ],
+  "notes": [
+    "由于当前来源包未纳入正式任命公告，v0 不断言 appointment/removal 事件。"
+  ]
+}

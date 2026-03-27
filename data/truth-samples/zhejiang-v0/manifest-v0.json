@@ -1,0 +1,196 @@
+{
+  "package_id": "zhejiang-v0",
+  "scope": {
+    "region": "zhejiang",
+    "system": "party_government",
+    "level": "tingju_and_above",
+    "as_of_date": "2026-03-20"
+  },
+  "status": {
+    "roster_frozen": true,
+    "sources_localized": true,
+    "standard_terms_prepared": true,
+    "facts_prepared": true,
+    "expected_relations_prepared": true,
+    "expected_timeline_prepared": true,
+    "first_batch_structured": true
+  },
+  "samples": [
+    {
+      "sample_id": "ZJ-M-01",
+      "slot_id": "ZJ-M-01",
+      "name": "王浩",
+      "role_label": "浙江省委主要负责人",
+      "public_title": "省委书记",
+      "priority": "main",
+      "official_sources": [
+        "https://ct.zj.gov.cn/art/2025/7/28/art_1688014_59027323.html"
+      ],
+      "local_snapshot_status": "captured_multi",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    },
+    {
+      "sample_id": "ZJ-M-02",
+      "slot_id": "ZJ-M-02",
+      "name": "刘捷",
+      "role_label": "浙江省政府主要负责人",
+      "public_title": "省委副书记、省长",
+      "priority": "main",
+      "official_sources": [
+        "https://jtyst.zj.gov.cn/art/2025/4/25/art_1229304975_59041300.html"
+      ],
+      "local_snapshot_status": "captured_multi",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    },
+    {
+      "sample_id": "ZJ-M-03",
+      "slot_id": "ZJ-M-03",
+      "name": "徐文光",
+      "role_label": "浙江省政府常务副职",
+      "public_title": "常务副省长",
+      "priority": "main",
+      "official_sources": [
+        "https://fzggw.zj.gov.cn/art/2025/3/5/art_1599545_58940478.html"
+      ],
+      "local_snapshot_status": "captured_multi",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    },
+    {
+      "sample_id": "ZJ-M-04",
+      "slot_id": "ZJ-M-04",
+      "name": "施清宏",
+      "role_label": "浙江省政府办公线主责角色",
+      "public_title": "省政府副秘书长",
+      "priority": "main",
+      "official_sources": [
+        "https://jxt.zj.gov.cn/art/2025/3/10/art_1229567690_58934456.html"
+      ],
+      "local_snapshot_status": "captured_multi",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    },
+    {
+      "sample_id": "ZJ-M-05",
+      "slot_id": "ZJ-M-05",
+      "name": "刘非",
+      "role_label": "杭州市委主要负责人",
+      "public_title": "省委常委、杭州市委书记",
+      "priority": "main",
+      "official_sources": [
+        "https://www.hangzhou.gov.cn/art/2025/6/3/art_1229868773_59113596.html"
+      ],
+      "local_snapshot_status": "captured_multi",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    },
+    {
+      "sample_id": "ZJ-M-06",
+      "slot_id": "ZJ-M-06",
+      "name": "姚高员",
+      "role_label": "杭州市政府主要负责人",
+      "public_title": "市委副书记、市长",
+      "priority": "main",
+      "official_sources": [
+        "https://www.hangzhou.gov.cn/art/2025/4/28/art_1229063387_1850817.html"
+      ],
+      "local_snapshot_status": "captured_multi",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    },
+    {
+      "sample_id": "ZJ-M-07",
+      "slot_id": "ZJ-M-07",
+      "name": "彭佳学",
+      "role_label": "宁波市委主要负责人",
+      "public_title": "省委常委、宁波市委书记",
+      "priority": "main",
+      "official_sources": [
+        "https://dsjj.ningbo.gov.cn/art/2025/3/11/art_1229053029_58946684.html"
+      ],
+      "local_snapshot_status": "captured_multi",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    },
+    {
+      "sample_id": "ZJ-M-08",
+      "slot_id": "ZJ-M-08",
+      "name": "汤飞帆",
+      "role_label": "宁波市政府主要负责人",
+      "public_title": "市委副书记、市长",
+      "priority": "main",
+      "official_sources": [
+        "https://dsjj.ningbo.gov.cn/art/2025/8/19/art_1229578994_58947735.html"
+      ],
+      "local_snapshot_status": "captured_multi",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    },
+    {
+      "sample_id": "ZJ-B-01",
+      "slot_id": "ZJ-B-01",
+      "name": "王成",
+      "role_label": "浙江省委组织线主要负责人",
+      "public_title": "省委副书记、组织部部长",
+      "priority": "backup",
+      "official_sources": [
+        "https://jyt.zj.gov.cn/art/2025/2/25/art_1532836_58943497.html"
+      ],
+      "local_snapshot_status": "captured_s1",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    },
+    {
+      "sample_id": "ZJ-B-03",
+      "slot_id": "ZJ-B-03",
+      "name": "陈瑾",
+      "role_label": "杭州市班子核心副职",
+      "public_title": "常务副市长",
+      "priority": "backup",
+      "official_sources": [
+        "https://www.hangzhou.gov.cn/art/2025/4/28/art_1229063387_1850817.html"
+      ],
+      "local_snapshot_status": "captured_s1",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    },
+    {
+      "sample_id": "ZJ-B-04",
+      "slot_id": "ZJ-B-04",
+      "name": "徐岩",
+      "role_label": "宁波市班子核心副职",
+      "public_title": "市委常委、副市长",
+      "priority": "backup",
+      "official_sources": [
+        "https://kjj.ningbo.gov.cn/art/2025/4/28/art_1229589471_58962903.html"
+      ],
+      "local_snapshot_status": "captured_s1",
+      "standard_terms_status": "prepared",
+      "facts_status": "prepared",
+      "expected_relations_status": "prepared",
+      "expected_timeline_status": "prepared"
+    }
+  ]
+}

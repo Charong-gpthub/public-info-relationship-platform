@@ -1,0 +1,19 @@
+{
+  "log_id": "RCM-20260320-0001",
+  "log_type": "recompute",
+  "object_type": "change_set",
+  "object_id": "CHG-20260320-0003",
+  "status": "success",
+  "started_at": "2026-03-20T23:15:00+08:00",
+  "ended_at": "2026-03-20T23:15:08+08:00",
+  "message": "Affected facts and relations recomputed.",
+  "error_message": null,
+  "trigger_source": "batch_edit",
+  "recompute_scope": "affected_objects_only",
+  "trigger_change_set_id": "CHG-20260320-0003",
+  "affected_term_count": 2,
+  "affected_fact_count": 5,
+  "affected_relation_count": 4,
+  "affected_timeline_count": 1,
+  "recompute_status": "success"
+}

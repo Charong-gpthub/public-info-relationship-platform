@@ -1,0 +1,33 @@
+{
+  "sample_id": "",
+  "slot_id": "",
+  "name": "",
+  "as_of_date": "2026-03-20",
+  "source_package": {
+    "official_sources": [],
+    "supporting_sources": [],
+    "local_snapshot_files": []
+  },
+  "standard_terms": {
+    "organizations": [],
+    "positions": [],
+    "schools": [],
+    "places": [],
+    "systems": []
+  },
+  "facts": {
+    "observations": [],
+    "tenure_facts": [],
+    "education_facts": [],
+    "event_facts": [],
+    "affiliation_facts": []
+  },
+  "expected_results": {
+    "person_person_relations": [],
+    "person_org_relations": [],
+    "org_org_relations": [],
+    "timeline_events": [],
+    "timeline_snapshots": []
+  },
+  "notes": []
+}
